@@ -12,14 +12,13 @@ export type Profile = {
   links: LinkItem[];
 };
 
-// TODO: 아래는 모두 보여주기용 더미 값입니다. 나중에 실제 내용으로 교체하세요.
 export const profile: Profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
-  image: "/profile-dummy.svg", // 실제 사진은 public/ 에 넣고 경로만 바꾸면 됩니다.
+  name: "이개발",
+  bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요.",
+  image: "/profile.png",
   links: [
-    { id: "github", title: "GitHub", url: "https://github.com" },
-    { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com" },
-    { id: "blog", title: "Blog", url: "https://velog.io" },
+    { id: "github", title: "♣︎ 깃허브", url: "https://github.com/Dave-Lee9058" },
+    { id: "blog", title: "☀︎ 블로그", url: "https://blog.naver.com/adsk12345" },
+    { id: "email", title: "♕ 이메일", url: "mailto:ds9058.lee@gmail.com" },
   ],
 };
