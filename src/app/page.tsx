@@ -1,5 +1,5 @@
 import ProfileHeader from "@/component/ProfileHeader";
-import LinkCard from "@/component/LinkCard";
+import LinkList from "@/component/LinkList";
 import { profile } from "@/data/profile";
 
 export default function Home() {
@@ -18,13 +18,7 @@ export default function Home() {
 
         {/* 하단: 링크 카드 세로 목록 */}
         <nav aria-label="링크 목록" className="mt-12">
-          <ul className="flex flex-col gap-4 sm:gap-5">
-            {profile.links.map((link) => (
-              <li key={link.id}>
-                <LinkCard title={link.title} url={link.url} />
-              </li>
-            ))}
-          </ul>
+          <LinkList links={profile.links} />
         </nav>
       </main>
     </>
